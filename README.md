@@ -123,4 +123,12 @@ streamlit run app.py
 \## Disclaimer
 
 This project is developed for educational purposes. It is not a substitute for professional medical advice, diagnosis, or treatment.
+## Application Screenshots
 
+### Medical RAG Assistant Interface
+
+![Application Interface](screenshots/app_interface.png)
+
+### Medical Question Answering
+
+![Diabetes Question and Answer](screenshots/diabetes_question.png)
