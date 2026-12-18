@@ -1,0 +1,36 @@
+# Common Cold
+
+## 1. What is the common cold?
+The common cold is a mild infection of the upper respiratory tract, mainly affecting the nose and throat.
+
+## 2. Causes
+Many different viruses can cause the common cold. Rhinoviruses are among the most common causes.
+
+## 3. Common symptoms
+Symptoms may include:
+- Sneezing
+- Runny nose
+- Stuffy nose
+- Sore throat
+- Cough
+- Headache
+
+## 4. How it spreads
+Cold viruses can spread through the air and through contact with contaminated surfaces followed by touching the eyes, nose or mouth.
+
+## 5. General care
+Rest and drinking enough fluids may help people feel more comfortable while recovering. Most colds improve on their own.
+
+## 6. Antibiotics
+Antibiotics do not treat the common cold because it is caused by viruses rather than bacteria.
+
+## 7. When to seek medical advice
+A healthcare professional should be contacted if symptoms are concerning, breathing becomes difficult, or symptoms worsen or do not improve.
+
+## Source
+Organization: MedlinePlus, U.S. National Library of Medicine
+Title: Common Cold
+URL: https://medlineplus.gov/commoncold.html
+
+## Educational notice
+This document provides general educational information. It is not a diagnosis or a substitute for professional medical advice.

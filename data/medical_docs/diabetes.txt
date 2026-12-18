@@ -1,0 +1,30 @@
+# Diabetes
+
+## 1. What is diabetes?
+Diabetes, also called diabetes mellitus, is a condition in which the level of glucose (sugar) in the blood becomes too high.
+
+## 2. What is insulin?
+Insulin is a hormone produced by the pancreas. It helps glucose move from the bloodstream into the body's cells for energy.
+
+## 3. Types of diabetes
+There are three main types:
+- Type 1 diabetes: The body produces little or no insulin.
+- Type 2 diabetes: The body does not use insulin effectively.
+- Gestational diabetes: Diabetes that develops during pregnancy.
+
+## 4. Common symptoms
+Possible symptoms include increased thirst, frequent urination, tiredness and blurred vision. Some people may have no noticeable symptoms.
+
+## 5. Diagnosis
+Healthcare professionals use blood tests, including the A1C test and blood glucose tests, to diagnose diabetes.
+
+## 6. General management
+Management depends on the type of diabetes and the individual. It may involve monitoring blood glucose, lifestyle changes and medicines prescribed by a healthcare professional.
+
+## Source
+Organization: MedlinePlus, U.S. National Library of Medicine
+Title: Diabetes
+URL: https://medlineplus.gov/diabetes.html
+
+## Educational notice
+This document provides general educational information. It is not a diagnosis or a substitute for professional medical advice.
